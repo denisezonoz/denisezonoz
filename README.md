@@ -2,7 +2,7 @@
 
 <img src="assets/banner.svg" width="100%" alt="Denise Zonoz banner"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&style=italic&size=22&duration=3200&pause=900&color=FF9EBB&center=true&vCenter=true&width=600&lines=hi%2C+i'm+denise+%E2%99%A1;CS+%2B+math+%40+texas+a%26m+'28;empowering+women+in+tech+&+engineering+%F0%9F%8E%80" alt="typing intro"/></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&style=italic&size=22&duration=3200&pause=900&color=FF9EBB&center=true&vCenter=true&width=600&lines=hi%2C+i'm+denise+%E2%99%A1;CS+%2B+math+%40+texas+a%26m+'28;empowering+women+in+tech+and+engineering+%F0%9F%8E%80" alt="typing intro"/></a>
 
 <a href="https://denisezonoz.github.io"><img src="assets/btn-website.svg" height="40" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/denisezonoz/"><img src="assets/btn-linkedin.svg" height="40" alt="LinkedIn"/></a>
