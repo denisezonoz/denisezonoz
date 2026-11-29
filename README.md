@@ -26,17 +26,6 @@ struct Den {
 };
 ```
 
-<details>
-<summary>🎀 <b>click for fun facts</b></summary>
-<br>
-
-- ✿ from Sugar Land, TX
-- ✿ built a CPU + ALU from NAND gates (Nand2Tetris)
-- ✿ currently deep in systems programming & probability
-- ✿ loves storytelling and design as much as code
-
-</details>
-
 <img src="assets/divider.svg" width="100%"/>
 
 <img src="assets/h-stack.svg" height="56" alt="tech stack"/>
