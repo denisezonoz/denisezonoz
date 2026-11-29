@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 30" width="900" height="30">
+<style>.h{animation:p 1.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes p{0%,100%{transform:scale(1)}50%{transform:scale(1.35)}}</style>
+<line x1="60" y1="15" x2="420" y2="15" stroke="#FFC2D4" stroke-width="1.5" stroke-dasharray="2 6" stroke-linecap="round"/>
+<line x1="480" y1="15" x2="840" y2="15" stroke="#FFC2D4" stroke-width="1.5" stroke-dasharray="2 6" stroke-linecap="round"/>
+<path class="h" d="M450 25 C430 13 440 0 450 9 C460 0 470 13 450 25 Z" fill="#FF9EBB"/>
+</svg>

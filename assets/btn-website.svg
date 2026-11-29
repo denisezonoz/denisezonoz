@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 187 48" width="187" height="48">
+<defs><linearGradient id="sh" x1="-1" x2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".7"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+<animate attributeName="x1" values="-1;1.5" dur="3s" repeatCount="indefinite"/><animate attributeName="x2" values="0;2.5" dur="3s" repeatCount="indefinite"/></linearGradient></defs>
+<rect x="2" y="2" width="183" height="44" rx="22" fill="#FFF0F5" stroke="#FF9EBB" stroke-width="2"/>
+<rect x="2" y="2" width="183" height="44" rx="22" fill="url(#sh)"/>
+<text x="93.5" y="30" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="3" fill="#E0668E">♡ PORTFOLIO</text>
+</svg>

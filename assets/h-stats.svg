@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 80" width="900" height="80">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#E0668E"/><stop offset="1" stop-color="#FFC2D4"/></linearGradient></defs>
+<style>
+.s{animation:s 2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes s{0%,100%{transform:scale(.7) rotate(0);opacity:.5}50%{transform:scale(1.15) rotate(45deg);opacity:1}}
+.b{animation:b 2.6s ease-in-out infinite}
+@keyframes b{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+</style>
+<path class="s" d="M40 22 L44 36 L58 40 L44 44 L40 58 L36 44 L22 40 L36 36 Z" fill="#FF9EBB"/>
+<text x="72" y="54" font-family="Georgia, serif" font-style="italic" font-weight="700" font-size="40" fill="url(#g)">github stats</text>
+<g transform="translate(369 40)"><g class="b">
+<path d="M0 -2 C-12 -18 -26 -16 -25 -4 C-24 8 -10 6 0 2 Z" fill="#FFC2D4" stroke="#E0668E" stroke-width="1.5"/>
+<path d="M0 -2 C12 -18 26 -16 25 -4 C24 8 10 6 0 2 Z" fill="#FFC2D4" stroke="#E0668E" stroke-width="1.5"/>
+<path d="M-2 2 L-9 16 L-3 14 L0 3 Z M2 2 L9 16 L3 14 L0 3 Z" fill="#FF9EBB" stroke="#E0668E" stroke-width="1.2"/>
+<circle r="5" fill="#FF9EBB" stroke="#E0668E" stroke-width="1.5"/></g></g>
+</svg>
