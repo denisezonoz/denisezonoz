@@ -4,7 +4,7 @@
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&style=italic&size=22&duration=3200&pause=900&color=FF9EBB&center=true&vCenter=true&width=600&lines=hi%2C+i'm+denise+%E2%99%A1;CS+%2B+math+%40+texas+a%26m+'28;empowering+women+in+tech+and+engineering+%F0%9F%8E%80" alt="typing intro"/></a>
 
-<a href="https://denisezonoz.github.io"><img src="assets/btn-website.svg" height="40" alt="Portfolio"/></a>
+<a href="https://www.denisezonoz.com"><img src="assets/btn-website.svg" height="40" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/denisezonoz/"><img src="assets/btn-linkedin.svg" height="40" alt="LinkedIn"/></a>
 
 <img src="https://komarev.com/ghpvc/?username=denisezonoz&color=FFC2D4&style=flat-square&label=visitors+%E2%99%A1" alt="visitor count"/>
@@ -43,7 +43,7 @@ struct Den {
 <div align="center">
 
 <a href="https://github.com/denisezonoz/boba-shop-pos"><img src="https://github-readme-stats.vercel.app/api/pin/?username=denisezonoz&repo=boba-shop-pos&bg_color=FFF8FB&title_color=E0668E&text_color=B05A78&icon_color=FF9EBB&border_color=FFC2D4&border_radius=14" alt="boba-shop-pos"/></a>
-<a href="https://github.com/denisezonoz/denisezonoz.github.io"><img src="https://github-readme-stats.vercel.app/api/pin/?username=denisezonoz&repo=denisezonoz.github.io&bg_color=FFF8FB&title_color=E0668E&text_color=B05A78&icon_color=FF9EBB&border_color=FFC2D4&border_radius=14" alt="portfolio site"/></a>
+<a href="https://github.com/denisezonoz/denisezonoz-personal-website"><img src="https://github-readme-stats.vercel.app/api/pin/?username=denisezonoz&repo=denisezonoz-personal-website&bg_color=FFF8FB&title_color=E0668E&text_color=B05A78&icon_color=FF9EBB&border_color=FFC2D4&border_radius=14" alt="portfolio site"/></a>
 
 </div>
 
